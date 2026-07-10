@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Privacy Policy for the Surf Reader (esurfr) mobile app.">
+<title>Privacy Policy — Surf Reader</title>
+<style>
+  :root {
+    --paper: #f3f6f7;
+    --surface: #ffffff;
+    --surface-2: #eef3f4;
+    --ink: #14232c;
+    --ink-soft: #3c4f57;
+    --muted: #61727a;
+    --line: #d9e2e4;
+    --accent: #0c7c8a;
+    --accent-deep: #0a5563;
+    --accent-soft: #e3eff1;
+    --sand: #b79f6f;
+    --warn-bg: #fbf3e2;
+    --warn-fg: #855511;
+    --warn-line: #e7d3a3;
+    --shadow: 0 1px 2px rgba(20, 35, 44, .04), 0 8px 30px rgba(20, 35, 44, .06);
+
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, ui-serif, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+    --measure: 68ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0b1418;
+      --surface: #101e24;
+      --surface-2: #142831;
+      --ink: #e3ecee;
+      --ink-soft: #b6c6cb;
+      --muted: #8399a1;
+      --line: #22353c;
+      --accent: #45b9c8;
+      --accent-deep: #7ad4e0;
+      --accent-soft: #12272e;
+      --sand: #c3ac7d;
+      --warn-bg: #241c10;
+      --warn-fg: #e6c588;
+      --warn-line: #463819;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 34px rgba(0, 0, 0, .34);
+    }
+  }
+
+  :root[data-theme="light"] {
+    --paper: #f3f6f7; --surface: #ffffff; --surface-2: #eef3f4;
+    --ink: #14232c; --ink-soft: #3c4f57; --muted: #61727a; --line: #d9e2e4;
+    --accent: #0c7c8a; --accent-deep: #0a5563; --accent-soft: #e3eff1; --sand: #b79f6f;
+    --warn-bg: #fbf3e2; --warn-fg: #855511; --warn-line: #e7d3a3;
+    --shadow: 0 1px 2px rgba(20,35,44,.04), 0 8px 30px rgba(20,35,44,.06);
+  }
+  :root[data-theme="dark"] {
+    --paper: #0b1418; --surface: #101e24; --surface-2: #142831;
+    --ink: #e3ecee; --ink-soft: #b6c6cb; --muted: #8399a1; --line: #22353c;
+    --accent: #45b9c8; --accent-deep: #7ad4e0; --accent-soft: #12272e; --sand: #c3ac7d;
+    --warn-bg: #241c10; --warn-fg: #e6c588; --warn-line: #463819;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 10px 34px rgba(0,0,0,.34);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .wrap {
+    max-width: 812px;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 4vw, 3.25rem) clamp(1.15rem, 5vw, 3rem) 5rem;
+  }
+
+  /* ---------- Header ---------- */
+  header.masthead {
+    padding-bottom: 2rem;
+    margin-bottom: 2.25rem;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: .72rem;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 .85rem;
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+  }
+  .eyebrow::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(90deg, var(--accent-soft), transparent);
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 6vw, 3.15rem);
+    line-height: 1.06;
+    letter-spacing: -.012em;
+    text-wrap: balance;
+    margin: 0 0 .5rem;
+    color: var(--ink);
+  }
+  .masthead .lede {
+    max-width: var(--measure);
+    color: var(--ink-soft);
+    font-size: 1.075rem;
+    margin: .9rem 0 1.6rem;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem .85rem;
+    font-family: var(--mono);
+    font-size: .74rem;
+    letter-spacing: .04em;
+    color: var(--muted);
+  }
+  .meta span {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: .3rem .72rem;
+    white-space: nowrap;
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .horizon { display: block; width: 100%; height: 26px; margin-top: 1.9rem; opacity: .8; }
+
+  /* ---------- Notice (semantic, pre-publish) ---------- */
+  .notice {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-line);
+    border-radius: 12px;
+    padding: 1.15rem 1.3rem;
+    margin: 0 0 2.5rem;
+    color: var(--warn-fg);
+    font-size: .95rem;
+    line-height: 1.6;
+  }
+  .notice .tag {
+    font-family: var(--mono);
+    font-size: .68rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: .45rem;
+    font-weight: 700;
+  }
+  .notice code {
+    font-family: var(--mono);
+    font-size: .86em;
+    background: color-mix(in srgb, var(--warn-fg) 12%, transparent);
+    padding: .05em .38em;
+    border-radius: 5px;
+  }
+  .notice a { color: inherit; text-decoration-color: color-mix(in srgb, var(--warn-fg) 45%, transparent); }
+
+  /* ---------- At a glance ---------- */
+  .glance {
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
+    border-radius: 14px;
+    padding: 1.5rem 1.6rem 1.65rem;
+    margin: 0 0 2.75rem;
+  }
+  .glance h2 {
+    font-family: var(--mono);
+    font-size: .74rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--accent-deep);
+    margin: 0 0 1rem;
+    border: 0;
+    padding: 0;
+  }
+  .glance ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+  .glance li { position: relative; padding-left: 1.9rem; color: var(--ink-soft); font-size: 1rem; }
+  .glance li strong { color: var(--ink); font-weight: 600; }
+  .glance li::before {
+    content: "";
+    position: absolute;
+    left: 0; top: .18em;
+    width: 1.15rem; height: 1.15rem;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 50% 50%, transparent 46%, var(--accent) 47%, var(--accent) 58%, transparent 59%),
+      var(--surface);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+  .glance li::after {
+    content: "";
+    position: absolute;
+    left: .34rem; top: .43em;
+    width: .46rem; height: .24rem;
+    border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent);
+    transform: rotate(-45deg);
+  }
+
+  /* ---------- Table of contents ---------- */
+  nav.toc {
+    margin: 0 0 3rem;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    padding: 1.35rem 1.5rem 1.5rem;
+  }
+  nav.toc h2 {
+    font-family: var(--mono);
+    font-size: .72rem; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 1rem; border: 0; padding: 0;
+  }
+  nav.toc ol {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: .15rem .5rem;
+    counter-reset: toc;
+  }
+  nav.toc a {
+    counter-increment: toc;
+    display: flex; gap: .7rem; align-items: baseline;
+    padding: .45rem .55rem;
+    border-radius: 8px;
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: .94rem;
+    transition: background .15s ease, color .15s ease;
+  }
+  nav.toc a::before {
+    content: counter(toc, decimal-leading-zero);
+    font-family: var(--mono); font-size: .74rem;
+    color: var(--accent); font-variant-numeric: tabular-nums;
+    min-width: 1.4rem;
+  }
+  nav.toc a:hover { background: var(--accent-soft); color: var(--ink); }
+
+  /* ---------- Sections ---------- */
+  section.clause {
+    padding-top: 2.4rem;
+    margin-top: 2.4rem;
+    border-top: 1px solid var(--line);
+  }
+  section.clause:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.55rem;
+    line-height: 1.2;
+    letter-spacing: -.008em;
+    text-wrap: balance;
+    color: var(--ink);
+    margin: 0 0 1rem;
+    display: flex;
+    gap: .85rem;
+    align-items: baseline;
+  }
+  h2 .num {
+    font-family: var(--mono);
+    font-size: .82rem;
+    font-weight: 500;
+    letter-spacing: .02em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 7px;
+    padding: .18em .5em;
+    line-height: 1;
+    align-self: center;
+    font-variant-numeric: tabular-nums;
+  }
+  h3 {
+    font-family: var(--sans);
+    font-weight: 700;
+    font-size: 1.02rem;
+    letter-spacing: .002em;
+    color: var(--ink);
+    margin: 1.9rem 0 .55rem;
+  }
+  p, li { color: var(--ink-soft); max-width: var(--measure); }
+  p { margin: 0 0 1.05rem; }
+  strong { color: var(--ink); font-weight: 600; }
+  a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+  a:hover { text-decoration-color: var(--accent); }
+
+  ul.body-list, ol.body-list { margin: 0 0 1.05rem; padding-left: 0; list-style: none; display: grid; gap: .6rem; max-width: var(--measure); }
+  ul.body-list li { position: relative; padding-left: 1.4rem; }
+  ul.body-list li::before {
+    content: ""; position: absolute; left: .1rem; top: .62em;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+  }
+
+  /* ---------- Table ---------- */
+  .table-scroll { overflow-x: auto; margin: 0 0 1.05rem; border: 1px solid var(--line); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .95rem; }
+  caption { text-align: left; caption-side: bottom; color: var(--muted); font-size: .85rem; padding: .7rem .1rem 0; }
+  th, td { text-align: left; padding: .8rem 1rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th {
+    font-family: var(--mono); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--muted); background: var(--surface-2); font-weight: 600;
+  }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody th { font-family: var(--sans); font-weight: 600; color: var(--ink); white-space: nowrap; }
+  td a { word-break: break-word; }
+
+  /* ---------- Contact ---------- */
+  .contact {
+    margin-top: 1.2rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.5rem 1.65rem;
+    box-shadow: var(--shadow);
+    max-width: var(--measure);
+  }
+  .contact .name { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; color: var(--ink); margin: 0 0 .3rem; }
+  .contact p { margin: .15rem 0; color: var(--ink-soft); }
+
+  footer.foot {
+    margin-top: 3.5rem; padding-top: 1.6rem; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .84rem;
+  }
+
+  a:focus-visible, nav.toc a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  @media (max-width: 540px) {
+    body { font-size: 1rem; }
+    h2 { font-size: 1.35rem; }
+    .glance, nav.toc, .contact { padding: 1.2rem 1.15rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>Surf Reader</h1>
+    <p class="lede">How we handle personal information in the Surf Reader app (also branded <em>esurfr</em>) — a local-first surf-session reader and training tracker for iOS and Android.</p>
+    <div class="meta">
+      <span>Effective <b>10 July 2026</b></span>
+      <span>Updated <b>10 July 2026</b></span>
+      <span>Governing law <b>Australia</b></span>
+    </div>
+    <svg class="horizon" viewBox="0 0 812 26" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 15 C 90 4, 150 4, 240 15 S 400 26, 490 15 S 650 4, 740 15 S 812 20, 812 15"
+            fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" opacity="0.55"/>
+      <path d="M0 20 C 100 12, 170 12, 270 20 S 440 28, 540 20 S 690 13, 812 20"
+            fill="none" stroke="var(--accent)" stroke-width="1" stroke-linecap="round" opacity="0.25"/>
+    </svg>
+  </header>
+
+  <aside class="notice">
+    <span class="tag">⚠ Complete before publishing</span>
+    Replace every <code>[bracketed placeholder]</code> below with your real details — legal entity name, ABN, contact email, and postal address — then host this page at a public URL and add that URL to App Store Connect and the Google Play Console. This document is grounded in what the app actually does, but it is <strong>not legal advice</strong>; have a qualified privacy lawyer review it before you publish. Delete this notice once complete.
+  </aside>
+
+  <p style="max-width:var(--measure);color:var(--ink-soft)">This Privacy Policy explains how <strong>[Legal entity name]</strong> (ABN <strong>[ABN]</strong>) (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) handles personal information in connection with the <strong>Surf Reader</strong> mobile application (the &ldquo;App&rdquo;), available on the Apple App Store and Google Play. We are the entity responsible for the App under the Australian <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles (APPs). Where the EU/UK GDPR or the California Consumer Privacy Act as amended (CCPA/CPRA) applies to you, we act as the data controller (or &ldquo;business&rdquo;) for the limited information described below.</p>
+
+  <div class="glance">
+    <h2>At a glance</h2>
+    <ul>
+      <li><strong>The app is local-first.</strong> Your sessions, reviews, plans, beach maps and settings live on your device — there are no accounts and no cloud copy.</li>
+      <li><strong>We don&rsquo;t sell or rent your data</strong>, and we don&rsquo;t track you across other apps or sites for advertising.</li>
+      <li><strong>We collect a little technical data</strong> — crash and diagnostic reports through Sentry — to keep the app working.</li>
+      <li><strong>Some features involve third parties only when you use them</strong> — voice dictation, sharing/printing, and in-app training videos.</li>
+      <li><strong>You can delete everything anytime</strong> with the in-app &ldquo;wipe all data&rdquo; option, or by uninstalling the app.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#s1">The short version</a></li>
+      <li><a href="#s2">Information we collect</a></li>
+      <li><a href="#s3">What we don&rsquo;t collect</a></li>
+      <li><a href="#s4">How we use information</a></li>
+      <li><a href="#s5">Legal bases (EU/UK)</a></li>
+      <li><a href="#s6">Disclosure &amp; third parties</a></li>
+      <li><a href="#s7">International transfers</a></li>
+      <li><a href="#s8">Data security</a></li>
+      <li><a href="#s9">Retention &amp; deletion</a></li>
+      <li><a href="#s10">Children&rsquo;s privacy</a></li>
+      <li><a href="#s11">Your privacy rights</a></li>
+      <li><a href="#s12">Changes to this policy</a></li>
+      <li><a href="#s13">Governing law</a></li>
+      <li><a href="#s14">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section class="clause" id="s1">
+    <h2><span class="num">01</span> The short version</h2>
+    <ul class="body-list">
+      <li>The App is <strong>local-first</strong>. Your surf sessions, reviews, plans, beach maps and settings are stored <strong>on your device</strong>. There are no accounts, logins, or a cloud database that mirrors your content.</li>
+      <li>We do <strong>not</strong> sell or rent your personal information, and we do <strong>not</strong> track you across other apps or websites for advertising.</li>
+      <li>We collect a <strong>small amount of technical data</strong> (crash and diagnostic reports) to keep the App working, through Sentry.</li>
+      <li>Some features hand data to your device&rsquo;s operating system or to third parties <strong>only when you choose to use them</strong> — voice dictation, sharing/printing, and in-app training videos.</li>
+      <li>You can delete everything at any time using the in-app &ldquo;wipe all data&rdquo; option or by uninstalling the App.</li>
+    </ul>
+  </section>
+
+  <section class="clause" id="s2">
+    <h2><span class="num">02</span> Information we collect</h2>
+
+    <h3>2.1 &nbsp;Information you create and store on your device</h3>
+    <p>When you use the App you can create surf <strong>sessions</strong>, <strong>reviews and ratings</strong>, <strong>plans</strong>, <strong>beach maps</strong> and <strong>drawings or screenshots of those maps</strong>, along with <strong>app preferences</strong> such as your chosen language and display settings. This content is stored <strong>locally on your device</strong> — in an on-device database, key–value store, and app file storage.</p>
+    <p>We do <strong>not</strong> transmit this content to us or to any server. It stays on your device unless <em>you</em> choose to share or print it (see 2.4). If you dictate text by voice, see 2.3.</p>
+
+    <h3>2.2 &nbsp;Crash and diagnostic data (Sentry)</h3>
+    <p>To detect and fix crashes and errors, the App uses <strong>Sentry</strong> (a product of Functional Software, Inc.). When the App encounters an error, it may send a diagnostic report that can include:</p>
+    <ul class="body-list">
+      <li>the type of error and a technical stack trace;</li>
+      <li>device and environment information such as device model, operating-system version, and App version;</li>
+      <li>a trail of recent, non-identifying in-app events (&ldquo;breadcrumbs&rdquo;) — for example that a share action was attempted, together with technical identifiers such as a share type or a random content identifier.</li>
+    </ul>
+    <p>We have <strong>not</strong> enabled personal-identifier collection in Sentry: reports are <strong>not</strong> linked to your name, email, or a user account (the App has none). Sentry may process the IP address used to transmit a report as part of delivering the service; we do not use it to identify you. Breadcrumb events are <strong>scrubbed against a strict allow-list</strong> in the App so that free-form text you type (such as notes or place names) is <strong>not</strong> included. We use this data solely to diagnose stability and quality issues.</p>
+
+    <h3>2.3 &nbsp;Voice dictation (optional)</h3>
+    <p>Some screens let you enter text by <strong>voice</strong> instead of typing. If you tap the microphone and grant permission, your device&rsquo;s operating system converts your speech to text using <strong>Apple&rsquo;s</strong> (iOS) or <strong>Google&rsquo;s / your device&rsquo;s</strong> (Android) speech-recognition service. Depending on your device and its settings, this processing may happen on-device or on the provider&rsquo;s servers, under <em>their</em> privacy policies.</p>
+    <p>We do <strong>not</strong> record, store, or transmit the audio ourselves. We receive only the <strong>transcribed text</strong>, which you can review and edit before you save it. If you don&rsquo;t use voice dictation, no audio is ever accessed. You can revoke microphone access at any time in your device settings.</p>
+
+    <h3>2.4 &nbsp;Sharing and printing (optional, user-initiated)</h3>
+    <p>When you choose to <strong>share</strong> or <strong>print</strong> a plan, session, or beach map, the App generates an image or PDF and passes it to your device&rsquo;s standard share or print sheet. <em>You</em> choose the destination — messages, email, another app, a printer. Once shared, the content leaves the App and is handled by the destination you selected and its provider, outside our control.</p>
+
+    <h3>2.5 &nbsp;In-app training content (embedded web view)</h3>
+    <p>The App includes a screen that loads training content from <strong>esurfr.com</strong> and plays videos via the <strong>Vimeo</strong> player inside an in-app browser view. We request <strong>&ldquo;do not track&rdquo;</strong> for embedded Vimeo playback, but Vimeo and esurfr.com may still process technical data (such as IP address, device/browser information, and playback events) under <em>their</em> privacy policies to deliver and measure the content.</p>
+
+    <h3>2.6 &nbsp;App updates</h3>
+    <p>The App uses <strong>Expo / EAS Update</strong> to deliver over-the-air updates. When it checks for or downloads an update, your device contacts Expo&rsquo;s update servers, which may process technical request metadata (such as IP address, App/runtime version, and device platform) to deliver the correct update.</p>
+
+    <h3>2.7 &nbsp;App stores and platforms</h3>
+    <p>We distribute the App through the <strong>Apple App Store</strong> and <strong>Google Play</strong>. When you download, install, or update the App — or contact the stores — Apple and Google collect and process information under <em>their</em> privacy policies, including aggregate download, performance, and (where you opt in) crash statistics. We may see this only in <strong>aggregated, de-identified</strong> form.</p>
+  </section>
+
+  <section class="clause" id="s3">
+    <h2><span class="num">03</span> What we don&rsquo;t collect</h2>
+    <ul class="body-list">
+      <li><strong>No accounts.</strong> There is no sign-up, login, or password.</li>
+      <li><strong>No location.</strong> The App does not request or access your device location.</li>
+      <li><strong>No camera or photo-library access.</strong></li>
+      <li><strong>No advertising.</strong> We use no advertising identifiers (no IDFA/AAID), ad networks, or third-party advertising or marketing analytics SDKs.</li>
+      <li><strong>No cross-app or cross-site tracking.</strong> The App&rsquo;s Apple privacy manifest declares <code>NSPrivacyTracking = false</code>.</li>
+      <li><strong>No selling or renting</strong> of personal information.</li>
+    </ul>
+  </section>
+
+  <section class="clause" id="s4">
+    <h2><span class="num">04</span> How we use information</h2>
+    <p>We use the limited information described above only to:</p>
+    <ul class="body-list">
+      <li>provide, maintain, and operate the App and its features;</li>
+      <li>diagnose crashes, fix bugs, and improve stability and performance;</li>
+      <li>deliver in-app training content and App updates you request; and</li>
+      <li>comply with legal obligations.</li>
+    </ul>
+    <p>We do <strong>not</strong> use your information for advertising, profiling, or automated decision-making that produces legal or similarly significant effects.</p>
+  </section>
+
+  <section class="clause" id="s5">
+    <h2><span class="num">05</span> Legal bases (EU/UK users)</h2>
+    <p>Where the GDPR or UK GDPR applies, we rely on:</p>
+    <ul class="body-list">
+      <li><strong>Legitimate interests</strong> (Art. 6(1)(f)) — to keep the App secure, stable, and functional (crash/diagnostic data), balanced against your privacy;</li>
+      <li><strong>Consent</strong> (Art. 6(1)(a)) — for optional features you actively enable, such as microphone/voice dictation; and</li>
+      <li><strong>Provision of the service</strong> (Art. 6(1)(b)) — to deliver App updates and content you request.</li>
+    </ul>
+    <p>You may withdraw consent at any time (for example, by revoking microphone permission) without affecting processing already carried out.</p>
+  </section>
+
+  <section class="clause" id="s6">
+    <h2><span class="num">06</span> Disclosure and third-party services</h2>
+    <p>We do not sell your personal information and we do not share it, except with the service providers that make the App work, and only for the purposes above:</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th scope="col">Service provider</th><th scope="col">Purpose</th><th scope="col">Privacy policy</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Sentry (Functional Software, Inc.)</th><td>Crash and error diagnostics</td><td><a href="https://sentry.io/privacy/">sentry.io/privacy</a></td></tr>
+          <tr><th scope="row">Apple</th><td>App distribution; iOS speech recognition; platform services</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
+          <tr><th scope="row">Google</th><td>Google Play distribution; Android speech recognition</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+          <tr><th scope="row">Vimeo</th><td>In-app training video playback</td><td><a href="https://vimeo.com/privacy">vimeo.com/privacy</a></td></tr>
+          <tr><th scope="row">Expo (650 Industries, Inc.)</th><td>Over-the-air App updates</td><td><a href="https://expo.dev/privacy">expo.dev/privacy</a></td></tr>
+          <tr><th scope="row">esurfr.com</th><td>In-app training content</td><td><a href="#s14">[link to your esurfr.com privacy policy]</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>We may also disclose information if required by law, to enforce our terms, or to protect the rights, safety, or property of our users or others.</p>
+  </section>
+
+  <section class="clause" id="s7">
+    <h2><span class="num">07</span> International data transfers</h2>
+    <p>We are based in <strong>Australia</strong>. Some of the service providers above (for example Sentry, Apple, Google, Vimeo, and Expo) may store or process data on servers <strong>outside your country</strong>, including in the United States. Where required, these transfers are protected by appropriate safeguards such as the providers&rsquo; Standard Contractual Clauses or equivalent mechanisms. By using the App you understand that limited technical data may be processed in those locations.</p>
+  </section>
+
+  <section class="clause" id="s8">
+    <h2><span class="num">08</span> Data security</h2>
+    <p>Content you create is stored within your device&rsquo;s <strong>app sandbox</strong>, protected by your device&rsquo;s operating-system security and any passcode or biometric lock you have set. Diagnostic data in transit to Sentry is encrypted using HTTPS/TLS. No method of storage or transmission is completely secure, but we take reasonable steps to protect the limited information involved. Because your content lives on your device, keeping your device secure and backed up matters — we cannot recover on-device content you delete or lose.</p>
+  </section>
+
+  <section class="clause" id="s9">
+    <h2><span class="num">09</span> Data retention and deletion</h2>
+    <ul class="body-list">
+      <li><strong>Your on-device content</strong> is retained until <em>you</em> delete it — via the App&rsquo;s <strong>&ldquo;wipe all data&rdquo;</strong> option, by deleting individual items, or by <strong>uninstalling</strong> the App (which removes its local data).</li>
+      <li><strong>Crash/diagnostic data</strong> in Sentry is retained for Sentry&rsquo;s standard retention period and then deleted or aggregated. Because these reports are not linked to your identity, we generally cannot single out or retrieve an individual user&rsquo;s reports.</li>
+      <li><strong>App store and provider data</strong> is retained by those providers under their own policies.</li>
+    </ul>
+  </section>
+
+  <section class="clause" id="s10">
+    <h2><span class="num">10</span> Children&rsquo;s privacy</h2>
+    <p>The App is a surf-training tool intended for a <strong>general audience</strong> and is <strong>not directed at children under 13</strong> (nor under 16 in jurisdictions that set that threshold). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, contact us and we will address it.</p>
+  </section>
+
+  <section class="clause" id="s11">
+    <h2><span class="num">11</span> Your privacy rights</h2>
+    <p>Because the App is local-first and holds no account for you, the fastest way to access, correct, or delete the content you create is <strong>directly in the App on your device</strong>. For the limited data described in this policy, you also have the following rights.</p>
+
+    <h3>11.1 &nbsp;Australia (Australian Privacy Principles)</h3>
+    <p>You may request <strong>access to</strong> and <strong>correction of</strong> the personal information we hold about you, and you may <strong>complain</strong> about how we handle it. We will respond within a reasonable time. If you are not satisfied with our response, you may lodge a complaint with the <strong>Office of the Australian Information Commissioner (OAIC)</strong> at <a href="https://www.oaic.gov.au">oaic.gov.au</a>.</p>
+
+    <h3>11.2 &nbsp;EU / UK (GDPR)</h3>
+    <p>You have the rights to <strong>access</strong>, <strong>rectification</strong>, <strong>erasure</strong>, <strong>restriction</strong> of processing, <strong>data portability</strong>, and to <strong>object</strong> to processing based on legitimate interests. You may also lodge a complaint with your local <strong>supervisory authority</strong>.</p>
+
+    <h3>11.3 &nbsp;California (CCPA/CPRA)</h3>
+    <p>You have the rights to <strong>know</strong> what personal information is collected and how it is used, to <strong>delete</strong> and <strong>correct</strong> it, and to <strong>opt out of the &ldquo;sale&rdquo; or &ldquo;sharing&rdquo;</strong> of personal information. <strong>We do not sell or share your personal information</strong>, and we do not knowingly process the personal information of consumers under 16 for such purposes. We will not discriminate against you for exercising your rights.</p>
+
+    <h3>11.4 &nbsp;How to exercise your rights</h3>
+    <p>Send requests to <strong>[privacy contact email]</strong>. We may need to verify your request. Because we hold little or no information that identifies you, we may be unable to associate a request with a specific individual; where that is the case we will explain why. You may use an authorised agent where the law permits.</p>
+  </section>
+
+  <section class="clause" id="s12">
+    <h2><span class="num">12</span> Changes to this policy</h2>
+    <p>We may update this policy from time to time. When we do, we will change the &ldquo;Updated&rdquo; date above and, for material changes, provide a more prominent notice (for example, in the App or in the store listing). Your continued use of the App after an update means you accept the revised policy.</p>
+  </section>
+
+  <section class="clause" id="s13">
+    <h2><span class="num">13</span> Governing law</h2>
+    <p>This policy is governed by the laws of <strong>Australia</strong> and the state or territory in which we are established, without regard to conflict-of-laws principles. Nothing in this policy limits rights you have under mandatory local law (including the GDPR, UK GDPR, CCPA/CPRA, or your local consumer and privacy laws).</p>
+  </section>
+
+  <section class="clause" id="s14">
+    <h2><span class="num">14</span> Contact us</h2>
+    <p>If you have a question or concern about your privacy or this policy, contact us and we&rsquo;ll do our best to resolve it.</p>
+    <div class="contact">
+      <p class="name">[Legal entity name]</p>
+      <p>[Postal address]</p>
+      <p>Email: <a href="mailto:[privacy contact email]">[privacy contact email]</a></p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    Surf Reader (esurfr) · Privacy Policy · Effective 10 July 2026. This page is grounded in the app&rsquo;s actual data behaviour and is provided as a drafting aid, not legal advice.
+  </footer>
+</div>
+</body>
+</html>
