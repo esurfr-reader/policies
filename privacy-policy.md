@@ -179,7 +179,7 @@ This policy is governed by the laws of **Australia** and the state or territory 
 ## 14. Contact us
 
 **Martin Dunn Surf Coaching**
-9/74 Marine Parade, Kingscliff QLD 2487, Australia
+9/74 Marine Parade, Kingscliff NSW 2487, Australia
 Email: **info@martindunn.com.au**
 
 If you have a question or concern about your privacy or this policy, contact us at the email above and we will do our best to resolve it.
