@@ -3,9 +3,7 @@
 **Effective date:** 10 July 2026
 **Last updated:** 10 July 2026
 
-> **⚠ Complete before publishing.** Replace every `[bracketed placeholder]` below with your real details, then host this at a public URL and add that URL to App Store Connect and the Google Play Console. This document is a drafting aid grounded in what the app actually does — it is **not legal advice**. Have a qualified privacy lawyer review it before you publish.
-
-This Privacy Policy explains how **[Legal entity name]** (ABN **[ABN]**) ("**we**", "**us**", "**our**") handles personal information in connection with the **Surf Reader** mobile application (the "**App**", also branded *esurfr*), available on the Apple App Store and Google Play.
+This Privacy Policy explains how **Martin Dunn Surf Coaching** (ABN **89 605 067 875**) ("**we**", "**us**", "**our**") handles personal information in connection with the **Surf Reader** mobile application (the "**App**", also branded *esurfr*), available on the Apple App Store and Google Play.
 
 We are the entity responsible for the App under the Australian *Privacy Act 1988* (Cth) and the Australian Privacy Principles (APPs). Where the EU/UK General Data Protection Regulation (GDPR) or the California Consumer Privacy Act as amended (CCPA/CPRA) applies to you, we act as the data controller (or "business") for the limited information described below.
 
@@ -112,7 +110,7 @@ We do not sell your personal information and we do not share it except with the 
 | Google | App distribution (Google Play); Android speech recognition | https://policies.google.com/privacy |
 | Vimeo | In-app training video playback | https://vimeo.com/privacy |
 | Expo (650 Industries, Inc.) | Over-the-air App updates | https://expo.dev/privacy |
-| esurfr.com | In-app training content | [link to your esurfr.com website privacy policy] |
+| esurfr.com | In-app training content | https://www.esurfr.com |
 
 We may also disclose information if required by law, to enforce our terms, or to protect the rights, safety, or property of our users or others.
 
@@ -162,7 +160,7 @@ You have the rights to **know** what personal information is collected and how i
 
 ### 11.4 How to exercise your rights
 
-Send requests to **[privacy contact email]**. We may need to verify your request. Because we hold little or no information that identifies you, we may be unable to associate a request with a specific individual; where that is the case we will explain why. You may use an authorised agent where the law permits.
+Send requests to **info@martindunn.com.au**. We may need to verify your request. Because we hold little or no information that identifies you, we may be unable to associate a request with a specific individual; where that is the case we will explain why. You may use an authorised agent where the law permits.
 
 ---
 
@@ -180,8 +178,8 @@ This policy is governed by the laws of **Australia** and the state or territory 
 
 ## 14. Contact us
 
-**[Legal entity name]**
-[Postal address]
-Email: **[privacy contact email]**
+**Martin Dunn Surf Coaching**
+9/74 Marine Parade, Kingscliff QLD 2487, Australia
+Email: **info@martindunn.com.au**
 
 If you have a question or concern about your privacy or this policy, contact us at the email above and we will do our best to resolve it.
